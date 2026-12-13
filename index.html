@@ -29,7 +29,7 @@
         </a>
 
         <nav aria-label="Navigasi utama" class="nav-desktop">
-          <a href="/" data-route="/" class="route-link nav-item">Overview</a>
+          <a href="/" data-route="/" class="route-link nav-item">Home</a>
           <a href="/about" data-route="/about" class="route-link nav-item"
             >About</a
           >
@@ -52,7 +52,17 @@
           aria-label="Buka menu navigasi"
           class="menu-toggle"
         >
-          Menu
+          <svg
+            class="hamburger-icon"
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            aria-hidden="true"
+          >
+            <line class="line-top" x1="4" y1="6" x2="20" y2="6" />
+            <line class="line-mid" x1="4" y1="12" x2="20" y2="12" />
+            <line class="line-bot" x1="4" y1="18" x2="20" y2="18" />
+          </svg>
         </button>
       </div>
 
@@ -61,7 +71,7 @@
         aria-label="Navigasi seluler"
         class="nav-mobile is-hidden"
       >
-        <a href="/" data-route="/" class="route-link nav-item">Overview</a>
+        <a href="/" data-route="/" class="route-link nav-item">Home</a>
         <a href="/about" data-route="/about" class="route-link nav-item"
           >About</a
         >
@@ -74,8 +84,6 @@
       </nav>
     </header>
 
-    <div id="toastContainer" aria-live="polite" class="toast-container"></div>
-
     <main class="container main-content">
       <!-- Bar Status Rute Aktif -->
       <div class="route-banner">
@@ -86,142 +94,123 @@
             <strong id="activeRouteLabel">/</strong></span
           >
         </div>
-        <span class="pill pill-yellow">Data Simulasi / Anonim</span>
       </div>
 
-      <!-- Bagian About -->
-      <section id="section-about" data-section="about" class="section-block">
+      <!-- 1. Welcome Page = Home (/) -->
+      <section id="section-home" data-section="home" class="section-block">
         <div class="hero-card">
-          <div class="hero-grid">
-            <div class="hero-copy">
-              <span class="pill pill-yellow"
-                >5+ Years Experience • Renewable Energy &amp; Solar PV EPC</span
-              >
-              <h1>Anggreini Pratiwi</h1>
-              <p class="hero-roles">
-                Project Management Office | Project Control | Document
-                Management | Software Engineer
-              </p>
-              <p class="hero-bio">
-                Project Management professional with over five years of
-                experience in project control, project monitoring, reporting,
-                and documentation management. Experienced in supporting
-                renewable energy and infrastructure projects, including Solar PV
-                EPC projects. Skilled in tracking project progress,
-                consolidating performance data, coordinating with
-                cross-functional teams, and supporting issue escalation.
-                Proficient in Microsoft Office and Microsoft Project, with
-                strong organizational, analytical, and documentation skills.
-              </p>
-              <div class="button-row">
-                <a
-                  href="/portfolio"
-                  data-route="/portfolio"
-                  class="btn btn-mint route-link"
-                >
-                  Lihat Portofolio
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/anggreinipra/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-lilac"
-                >
-                  Hubungi via LinkedIn
-                </a>
-              </div>
-            </div>
+          <span class="pill pill-yellow">Welcome</span>
+          <h1>Anggreini Pratiwi</h1>
+          <p class="hero-roles">
+            Project Management Office | Project Control | Document Control |
+            Boardgame | Software Engineer
+          </p>
+          <p class="hero-bio">
+            Selamat datang di halaman portofolio pribadi. Gunakan navigasi di
+            atas untuk membuka Curriculum Vitae (About), daftar kategori
+            Portfolio, atau tautan Contact.
+          </p>
+          <div class="button-row">
+            <a href="/about" data-route="/about" class="btn btn-mint route-link"
+              >Lihat CV (About)</a
+            >
+            <a
+              href="/portfolio"
+              data-route="/portfolio"
+              class="btn btn-lilac route-link"
+              >Lihat Portfolio</a
+            >
+            <a
+              href="/contact"
+              data-route="/contact"
+              class="btn btn-yellow route-link"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </section>
 
-            <aside class="reporting-panel">
-              <h2>Fokus Pelaporan &amp; Alat Utama</h2>
-              <ul class="reporting-list">
-                <li class="reporting-item tone-mint">
-                  <strong>Manager &amp; GM</strong>
-                  <span
-                    >Progres mingguan, S-curve, deviasi jadwal, dan eskalasi isu
-                    lintas tim.</span
-                  >
-                </li>
-                <li class="reporting-item tone-lilac">
-                  <strong>Direksi</strong>
-                  <span
-                    >Ringkasan KPI eksekutif dan kesehatan portofolio proyek
-                    berbasis database.</span
-                  >
-                </li>
-                <li class="reporting-item tone-yellow">
-                  <strong>Toolkit Utama</strong>
-                  <span
-                    >Microsoft Office, Microsoft Project, Database &amp;
-                    Dashboard, Next.js &amp; TypeScript.</span
-                  >
-                </li>
-              </ul>
-            </aside>
+      <!-- 2. About = Template Curriculum Vitae (/about) -->
+      <section
+        id="section-about"
+        data-section="about"
+        class="section-block is-hidden"
+      >
+        <div class="section-header">
+          <div>
+            <h2>About — Curriculum Vitae</h2>
+            <p class="muted">
+              Edit langsung teks di dalam bagian HTML ini untuk melengkapi CV
+              Anda.
+            </p>
           </div>
         </div>
 
-        <div class="pillar-grid">
+        <div class="pillar-grid cv-grid">
           <article class="card">
-            <span class="pill pill-mint">PMO</span>
-            <h3>Project Management Office</h3>
-            <p>
-              Konsolidasi database proyek dan dashboard laporan rutin untuk
-              Manager, GM, dan Direksi.
+            <span class="pill pill-mint">Ringkasan Profil</span>
+            <h3>Anggreini Pratiwi</h3>
+            <p class="muted">
+              [Isi ringkasan profil singkat, domisili, dan fokus karier Anda di
+              sini.]
             </p>
           </article>
+
           <article class="card">
-            <span class="pill pill-lilac">Control</span>
-            <h3>Project Control</h3>
-            <p>
-              Pemantauan progres fisik, jadwal baseline, analisis deviasi, serta
-              dukungan eskalasi isu Solar PV EPC.
-            </p>
+            <span class="pill pill-lilac">Pengalaman Kerja</span>
+            <h3>Riwayat Posisi</h3>
+            <ul class="cv-list">
+              <li>
+                <strong>[Nama Posisi 1]</strong> — [Perusahaan] ([Tahun Mulai –
+                Selesai])
+              </li>
+              <li>
+                <strong>[Nama Posisi 2]</strong> — [Perusahaan] ([Tahun Mulai –
+                Selesai])
+              </li>
+            </ul>
           </article>
+
           <article class="card">
-            <span class="pill pill-yellow">Docs</span>
-            <h3>Document Management</h3>
-            <p>
-              Pengendalian penomoran dokumen, riwayat revisi, distribusi resmi,
-              dan kerapian audit trail.
-            </p>
+            <span class="pill pill-yellow">Pendidikan &amp; Sertifikasi</span>
+            <h3>Latar Belakang Akademik</h3>
+            <ul class="cv-list">
+              <li>
+                <strong>[Gelar / Jurusan]</strong> — [Nama Institusi] ([Tahun])
+              </li>
+              <li>
+                <strong>[Sertifikasi / Pelatihan]</strong> — [Penyelenggara]
+                ([Tahun])
+              </li>
+            </ul>
           </article>
+
           <article class="card">
-            <span class="pill pill-mint">Web</span>
-            <h3>Software Engineer</h3>
-            <p>
-              Pengembangan antarmuka pelaporan modern yang responsif dengan
-              Next.js dan TypeScript.
-            </p>
+            <span class="pill pill-mint">Keahlian &amp; Alat</span>
+            <h3>Kompetensi Utama</h3>
+            <ul class="cv-list">
+              <li>
+                [Isi keahlian Project Management Office / Project Control]
+              </li>
+              <li>[Isi keahlian Document Control / Software Engineer]</li>
+            </ul>
           </article>
         </div>
       </section>
 
-      <!-- Bagian Portfolio -->
+      <!-- 3. Portfolio = Daftar 5 Section Kategori (/portfolio) -->
       <section
         id="section-portfolio"
         data-section="portfolio"
-        class="section-block"
+        class="section-block is-hidden"
       >
         <div class="section-header">
           <div>
             <h2>Portfolio</h2>
             <p class="muted">
-              Template studi kasus PMO, database, dashboard manajemen, project
-              control, document control, dan project coordinator office yang
-              dapat diperbarui serta diekspor ke JSON.
+              Pilih kategori untuk memfilter daftar section portofolio di bawah
+              ini.
             </p>
-          </div>
-          <div class="button-row">
-            <button id="toggleEditorBtn" type="button" class="btn btn-mint">
-              + Tambah Portofolio
-            </button>
-            <button id="exportJsonBtn" type="button" class="btn btn-lilac">
-              Ekspor JSON
-            </button>
-            <button id="resetDataBtn" type="button" class="btn btn-yellow">
-              Reset Template
-            </button>
           </div>
         </div>
 
@@ -232,176 +221,102 @@
           aria-label="Filter kategori portofolio"
         ></div>
 
-        <form id="portfolioEditorForm" class="card editor-form is-hidden">
-          <div class="editor-header">
-            <h3 id="editorHeading">Tambah Item Portofolio</h3>
-            <button id="cancelEditorBtn" type="button" class="btn btn-subtle">
-              Tutup
-            </button>
-          </div>
+        <div id="portfolioList" class="portfolio-grid">
+          <article
+            class="card portfolio-section-card"
+            data-category="Project Management Office"
+          >
+            <span class="pill pill-mint">01</span>
+            <h3>Project Management Office</h3>
+            <p class="muted">
+              [Isi daftar proyek, dashboard, atau laporan PMO Anda di sini.]
+            </p>
+          </article>
 
-          <input type="hidden" id="itemId" />
-          <div class="form-grid">
-            <label class="field">
-              <span>Judul Studi Kasus *</span>
-              <input
-                id="itemTitle"
-                type="text"
-                required
-                placeholder="Contoh: Dashboard S-Curve Solar PV"
-              />
-            </label>
-            <label class="field">
-              <span>Kategori *</span>
-              <select id="itemCategory">
-                <option value="Dashboard">Dashboard</option>
-                <option value="Database">Database</option>
-                <option value="Project Control">Project Control</option>
-                <option value="Document Control">Document Control</option>
-                <option value="Project Coordinator Office">
-                  Project Coordinator Office
-                </option>
-              </select>
-            </label>
-            <label class="field">
-              <span>Target Manajemen *</span>
-              <input
-                id="itemAudience"
-                type="text"
-                required
-                placeholder="Manager / GM / Direksi"
-              />
-            </label>
-            <label class="field">
-              <span>Sektor</span>
-              <input
-                id="itemSector"
-                type="text"
-                placeholder="Solar PV EPC (Anonim)"
-              />
-            </label>
-            <label class="field">
-              <span>Status</span>
-              <select id="itemStatus">
-                <option value="Active Template">Active Template</option>
-                <option value="In Refinement">In Refinement</option>
-                <option value="Executive Ready">Executive Ready</option>
-              </select>
-            </label>
-            <label class="field">
-              <span>Alat (pisahkan dengan koma)</span>
-              <input
-                id="itemTools"
-                type="text"
-                placeholder="MS Project, Excel, SQL"
-              />
-            </label>
-          </div>
+          <article
+            class="card portfolio-section-card"
+            data-category="Project Control"
+          >
+            <span class="pill pill-lilac">02</span>
+            <h3>Project Control</h3>
+            <p class="muted">
+              [Isi daftar S-curve, pelacakan jadwal, biaya, atau risiko di
+              sini.]
+            </p>
+          </article>
 
-          <label class="field">
-            <span>Ringkasan &amp; Dampak (Data Simulasi) *</span>
-            <textarea id="itemSummary" rows="3" required></textarea>
-          </label>
+          <article
+            class="card portfolio-section-card"
+            data-category="Document Control"
+          >
+            <span class="pill pill-yellow">03</span>
+            <h3>Document Control</h3>
+            <p class="muted">
+              [Isi daftar document register, kontrol revisi, dan distribusi di
+              sini.]
+            </p>
+          </article>
 
-          <label class="field">
-            <span>Metrik Simulasi</span>
-            <input
-              id="itemMetric"
-              type="text"
-              placeholder="Contoh: Konsolidasi laporan 40% lebih cepat (simulasi)"
-            />
-          </label>
+          <article
+            class="card portfolio-section-card"
+            data-category="Boardgame"
+          >
+            <span class="pill pill-mint">04</span>
+            <h3>Boardgame</h3>
+            <p class="muted">
+              [Isi daftar desain, aturan, atau dokumentasi proyek boardgame di
+              sini.]
+            </p>
+          </article>
 
-          <div class="form-actions">
-            <button type="submit" class="btn btn-mint">Simpan Perubahan</button>
-          </div>
-        </form>
-
-        <div id="portfolioGrid" class="portfolio-grid"></div>
+          <article
+            class="card portfolio-section-card"
+            data-category="Software Engineer"
+          >
+            <span class="pill pill-lilac">05</span>
+            <h3>Software Engineer</h3>
+            <p class="muted">
+              [Isi daftar aplikasi web, skrip otomasi, atau repositori kode di
+              sini.]
+            </p>
+          </article>
+        </div>
       </section>
 
-      <!-- Bagian Contact -->
+      <!-- 4. Contact = GitHub & LinkedIn (/contact) -->
       <section
         id="section-contact"
         data-section="contact"
-        class="section-block"
+        class="section-block is-hidden"
       >
         <div class="contact-card">
-          <div class="contact-grid">
-            <div class="contact-info">
-              <h2>Contact</h2>
-              <p class="muted">
-                Terbuka untuk diskusi seputar peran Project Management Office,
-                Project Control, Document Management, serta pengembangan
-                dashboard pelaporan manajemen.
-              </p>
-              <a
-                href="https://github.com/anggreinipra"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-link"
-              >
-                <div>
-                  <span class="social-label">GitHub</span>
-                  <strong>github.com/anggreinipra</strong>
-                </div>
-                <span class="pill pill-mint">Buka</span>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/anggreinipra/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-link"
-              >
-                <div>
-                  <span class="social-label">LinkedIn</span>
-                  <strong>linkedin.com/in/anggreinipra</strong>
-                </div>
-                <span class="pill pill-lilac">Buka</span>
-              </a>
-            </div>
-
-            <form id="contactForm" class="card contact-form">
-              <h3>Kirim Pesan Singkat</h3>
-              <div class="form-grid two-col">
-                <label class="field">
-                  <span>Nama *</span>
-                  <input
-                    id="contactName"
-                    type="text"
-                    required
-                    placeholder="Nama Anda"
-                  />
-                </label>
-                <label class="field">
-                  <span>Email *</span>
-                  <input
-                    id="contactEmail"
-                    type="email"
-                    required
-                    placeholder="nama@perusahaan.com"
-                  />
-                </label>
+          <h2>Contact</h2>
+          <p class="muted">Terhubung melalui tautan profesional berikut:</p>
+          <div class="contact-links-grid">
+            <a
+              href="https://github.com/anggreinipra"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div>
+                <span class="social-label">GitHub</span>
+                <strong>https://github.com/anggreinipra</strong>
               </div>
-              <label class="field">
-                <span>Peran Pengirim</span>
-                <select id="contactRole">
-                  <option value="Manager / GM">Manager / GM</option>
-                  <option value="Direksi">Direksi</option>
-                  <option value="Recruiter / HR">Recruiter / HR</option>
-                  <option value="Kolaborator / Klien">
-                    Kolaborator / Klien
-                  </option>
-                </select>
-              </label>
-              <label class="field">
-                <span>Pesan *</span>
-                <textarea id="contactMessage" rows="3" required></textarea>
-              </label>
-              <button type="submit" class="btn btn-lilac">
-                Kirim Pesan (Simulasi)
-              </button>
-            </form>
+              <span class="pill pill-mint">Buka</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/anggreinipra/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div>
+                <span class="social-label">LinkedIn</span>
+                <strong>https://www.linkedin.com/in/anggreinipra/</strong>
+              </div>
+              <span class="pill pill-lilac">Buka</span>
+            </a>
           </div>
         </div>
       </section>
@@ -409,42 +324,14 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>
-          &copy; 2026 Anggreini Pratiwi. Seluruh angka studi kasus menggunakan
-          data simulasi/anonim.
-        </p>
+        <p>&copy; 2026 Anggreini Pratiwi.</p>
         <a href="/" data-route="/" class="route-link footer-top"
-          >Kembali ke atas</a
+          >Kembali ke Home</a
         >
       </div>
     </footer>
 
-    <!-- Modal Detail Studi Kasus -->
-    <div
-      id="detailModal"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modalTitle"
-      class="modal-backdrop is-hidden"
-    >
-      <div class="modal-dialog">
-        <div class="modal-header">
-          <div>
-            <span id="modalCategory" class="pill pill-mint"></span>
-            <h3 id="modalTitle"></h3>
-          </div>
-          <button id="closeModalBtn" type="button" class="btn btn-subtle">
-            Tutup
-          </button>
-        </div>
-        <div id="modalMeta" class="meta-row"></div>
-        <p id="modalSummary" class="modal-summary"></p>
-        <div id="modalMetric" class="metric-box"></div>
-        <div id="modalTools" class="meta-row"></div>
-      </div>
-    </div>
-
-    <!-- File hasil kompilasi TypeScript (tsc portfolio.ts --target es2020 --module esnext) -->
+    <!-- File hasil kompilasi TypeScript -->
     <script type="module" src="./dist/portfolio.js"></script>
   </body>
 </html>
