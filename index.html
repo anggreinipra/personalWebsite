@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Anggreini Pratiwi — PMO, Project Control, Document Management &amp;
+      Software Engineer
+    </title>
+    <meta
+      name="description"
+      content="Landing page portofolio Anggreini Pratiwi: Project Management Office, Project Control, Document Management, dan Software Engineer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Header & Navigasi (Next.js App Router: /, /about, /portfolio, /contact) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" data-route="/" class="brand route-link">
+          <span class="brand-badge" aria-hidden="true">AP</span>
+          <span class="brand-name">Anggreini Pratiwi</span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="nav-desktop">
+          <a href="/" data-route="/" class="route-link nav-item">Overview</a>
+          <a href="/about" data-route="/about" class="route-link nav-item"
+            >About</a
+          >
+          <a
+            href="/portfolio"
+            data-route="/portfolio"
+            class="route-link nav-item"
+            >Portfolio</a
+          >
+          <a href="/contact" data-route="/contact" class="route-link nav-item"
+            >Contact</a
+          >
+        </nav>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Buka menu navigasi"
+          class="menu-toggle"
+        >
+          Menu
+        </button>
+      </div>
+
+      <nav
+        id="mobileNav"
+        aria-label="Navigasi seluler"
+        class="nav-mobile is-hidden"
+      >
+        <a href="/" data-route="/" class="route-link nav-item">Overview</a>
+        <a href="/about" data-route="/about" class="route-link nav-item"
+          >About</a
+        >
+        <a href="/portfolio" data-route="/portfolio" class="route-link nav-item"
+          >Portfolio</a
+        >
+        <a href="/contact" data-route="/contact" class="route-link nav-item"
+          >Contact</a
+        >
+      </nav>
+    </header>
+
+    <div id="toastContainer" aria-live="polite" class="toast-container"></div>
+
+    <main class="container main-content">
+      <!-- Bar Status Rute Aktif -->
+      <div class="route-banner">
+        <div class="route-indicator">
+          <span class="dot" aria-hidden="true"></span>
+          <span
+            >Rute aktif (Next.js):
+            <strong id="activeRouteLabel">/</strong></span
+          >
+        </div>
+        <span class="pill pill-yellow">Data Simulasi / Anonim</span>
+      </div>
+
+      <!-- Bagian About -->
+      <section id="section-about" data-section="about" class="section-block">
+        <div class="hero-card">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <span class="pill pill-yellow"
+                >5+ Years Experience • Renewable Energy &amp; Solar PV EPC</span
+              >
+              <h1>Anggreini Pratiwi</h1>
+              <p class="hero-roles">
+                Project Management Office | Project Control | Document
+                Management | Software Engineer
+              </p>
+              <p class="hero-bio">
+                Project Management professional with over five years of
+                experience in project control, project monitoring, reporting,
+                and documentation management. Experienced in supporting
+                renewable energy and infrastructure projects, including Solar PV
+                EPC projects. Skilled in tracking project progress,
+                consolidating performance data, coordinating with
+                cross-functional teams, and supporting issue escalation.
+                Proficient in Microsoft Office and Microsoft Project, with
+                strong organizational, analytical, and documentation skills.
+              </p>
+              <div class="button-row">
+                <a
+                  href="/portfolio"
+                  data-route="/portfolio"
+                  class="btn btn-mint route-link"
+                >
+                  Lihat Portofolio
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/anggreinipra/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-lilac"
+                >
+                  Hubungi via LinkedIn
+                </a>
+              </div>
+            </div>
+
+            <aside class="reporting-panel">
+              <h2>Fokus Pelaporan &amp; Alat Utama</h2>
+              <ul class="reporting-list">
+                <li class="reporting-item tone-mint">
+                  <strong>Manager &amp; GM</strong>
+                  <span
+                    >Progres mingguan, S-curve, deviasi jadwal, dan eskalasi isu
+                    lintas tim.</span
+                  >
+                </li>
+                <li class="reporting-item tone-lilac">
+                  <strong>Direksi</strong>
+                  <span
+                    >Ringkasan KPI eksekutif dan kesehatan portofolio proyek
+                    berbasis database.</span
+                  >
+                </li>
+                <li class="reporting-item tone-yellow">
+                  <strong>Toolkit Utama</strong>
+                  <span
+                    >Microsoft Office, Microsoft Project, Database &amp;
+                    Dashboard, Next.js &amp; TypeScript.</span
+                  >
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="card">
+            <span class="pill pill-mint">PMO</span>
+            <h3>Project Management Office</h3>
+            <p>
+              Konsolidasi database proyek dan dashboard laporan rutin untuk
+              Manager, GM, dan Direksi.
+            </p>
+          </article>
+          <article class="card">
+            <span class="pill pill-lilac">Control</span>
+            <h3>Project Control</h3>
+            <p>
+              Pemantauan progres fisik, jadwal baseline, analisis deviasi, serta
+              dukungan eskalasi isu Solar PV EPC.
+            </p>
+          </article>
+          <article class="card">
+            <span class="pill pill-yellow">Docs</span>
+            <h3>Document Management</h3>
+            <p>
+              Pengendalian penomoran dokumen, riwayat revisi, distribusi resmi,
+              dan kerapian audit trail.
+            </p>
+          </article>
+          <article class="card">
+            <span class="pill pill-mint">Web</span>
+            <h3>Software Engineer</h3>
+            <p>
+              Pengembangan antarmuka pelaporan modern yang responsif dengan
+              Next.js dan TypeScript.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bagian Portfolio -->
+      <section
+        id="section-portfolio"
+        data-section="portfolio"
+        class="section-block"
+      >
+        <div class="section-header">
+          <div>
+            <h2>Portfolio</h2>
+            <p class="muted">
+              Template studi kasus PMO, database, dashboard manajemen, project
+              control, document control, dan project coordinator office yang
+              dapat diperbarui serta diekspor ke JSON.
+            </p>
+          </div>
+          <div class="button-row">
+            <button id="toggleEditorBtn" type="button" class="btn btn-mint">
+              + Tambah Portofolio
+            </button>
+            <button id="exportJsonBtn" type="button" class="btn btn-lilac">
+              Ekspor JSON
+            </button>
+            <button id="resetDataBtn" type="button" class="btn btn-yellow">
+              Reset Template
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="categoryFilters"
+          class="filter-bar"
+          role="group"
+          aria-label="Filter kategori portofolio"
+        ></div>
+
+        <form id="portfolioEditorForm" class="card editor-form is-hidden">
+          <div class="editor-header">
+            <h3 id="editorHeading">Tambah Item Portofolio</h3>
+            <button id="cancelEditorBtn" type="button" class="btn btn-subtle">
+              Tutup
+            </button>
+          </div>
+
+          <input type="hidden" id="itemId" />
+          <div class="form-grid">
+            <label class="field">
+              <span>Judul Studi Kasus *</span>
+              <input
+                id="itemTitle"
+                type="text"
+                required
+                placeholder="Contoh: Dashboard S-Curve Solar PV"
+              />
+            </label>
+            <label class="field">
+              <span>Kategori *</span>
+              <select id="itemCategory">
+                <option value="Dashboard">Dashboard</option>
+                <option value="Database">Database</option>
+                <option value="Project Control">Project Control</option>
+                <option value="Document Control">Document Control</option>
+                <option value="Project Coordinator Office">
+                  Project Coordinator Office
+                </option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Target Manajemen *</span>
+              <input
+                id="itemAudience"
+                type="text"
+                required
+                placeholder="Manager / GM / Direksi"
+              />
+            </label>
+            <label class="field">
+              <span>Sektor</span>
+              <input
+                id="itemSector"
+                type="text"
+                placeholder="Solar PV EPC (Anonim)"
+              />
+            </label>
+            <label class="field">
+              <span>Status</span>
+              <select id="itemStatus">
+                <option value="Active Template">Active Template</option>
+                <option value="In Refinement">In Refinement</option>
+                <option value="Executive Ready">Executive Ready</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Alat (pisahkan dengan koma)</span>
+              <input
+                id="itemTools"
+                type="text"
+                placeholder="MS Project, Excel, SQL"
+              />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Ringkasan &amp; Dampak (Data Simulasi) *</span>
+            <textarea id="itemSummary" rows="3" required></textarea>
+          </label>
+
+          <label class="field">
+            <span>Metrik Simulasi</span>
+            <input
+              id="itemMetric"
+              type="text"
+              placeholder="Contoh: Konsolidasi laporan 40% lebih cepat (simulasi)"
+            />
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-mint">Simpan Perubahan</button>
+          </div>
+        </form>
+
+        <div id="portfolioGrid" class="portfolio-grid"></div>
+      </section>
+
+      <!-- Bagian Contact -->
+      <section
+        id="section-contact"
+        data-section="contact"
+        class="section-block"
+      >
+        <div class="contact-card">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <h2>Contact</h2>
+              <p class="muted">
+                Terbuka untuk diskusi seputar peran Project Management Office,
+                Project Control, Document Management, serta pengembangan
+                dashboard pelaporan manajemen.
+              </p>
+              <a
+                href="https://github.com/anggreinipra"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+              >
+                <div>
+                  <span class="social-label">GitHub</span>
+                  <strong>github.com/anggreinipra</strong>
+                </div>
+                <span class="pill pill-mint">Buka</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/anggreinipra/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+              >
+                <div>
+                  <span class="social-label">LinkedIn</span>
+                  <strong>linkedin.com/in/anggreinipra</strong>
+                </div>
+                <span class="pill pill-lilac">Buka</span>
+              </a>
+            </div>
+
+            <form id="contactForm" class="card contact-form">
+              <h3>Kirim Pesan Singkat</h3>
+              <div class="form-grid two-col">
+                <label class="field">
+                  <span>Nama *</span>
+                  <input
+                    id="contactName"
+                    type="text"
+                    required
+                    placeholder="Nama Anda"
+                  />
+                </label>
+                <label class="field">
+                  <span>Email *</span>
+                  <input
+                    id="contactEmail"
+                    type="email"
+                    required
+                    placeholder="nama@perusahaan.com"
+                  />
+                </label>
+              </div>
+              <label class="field">
+                <span>Peran Pengirim</span>
+                <select id="contactRole">
+                  <option value="Manager / GM">Manager / GM</option>
+                  <option value="Direksi">Direksi</option>
+                  <option value="Recruiter / HR">Recruiter / HR</option>
+                  <option value="Kolaborator / Klien">
+                    Kolaborator / Klien
+                  </option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Pesan *</span>
+                <textarea id="contactMessage" rows="3" required></textarea>
+              </label>
+              <button type="submit" class="btn btn-lilac">
+                Kirim Pesan (Simulasi)
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; 2026 Anggreini Pratiwi. Seluruh angka studi kasus menggunakan
+          data simulasi/anonim.
+        </p>
+        <a href="/" data-route="/" class="route-link footer-top"
+          >Kembali ke atas</a
+        >
+      </div>
+    </footer>
+
+    <!-- Modal Detail Studi Kasus -->
+    <div
+      id="detailModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      class="modal-backdrop is-hidden"
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <span id="modalCategory" class="pill pill-mint"></span>
+            <h3 id="modalTitle"></h3>
+          </div>
+          <button id="closeModalBtn" type="button" class="btn btn-subtle">
+            Tutup
+          </button>
+        </div>
+        <div id="modalMeta" class="meta-row"></div>
+        <p id="modalSummary" class="modal-summary"></p>
+        <div id="modalMetric" class="metric-box"></div>
+        <div id="modalTools" class="meta-row"></div>
+      </div>
+    </div>
+
+    <!-- File hasil kompilasi TypeScript (tsc portfolio.ts --target es2020 --module esnext) -->
+    <script type="module" src="./dist/portfolio.js"></script>
+  </body>
+</html>
